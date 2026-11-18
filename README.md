@@ -851,6 +851,10 @@ Der Bereich **ROMs und BIOS** (der Pfad `/roms`) hatte ein Stimmigkeitsproblem: 
 Es gab keine Möglichkeit, die ROM-Bibliothek als Ganzes zu sehen oder zu verwalten. Jetzt ist es **eine
 Seite mit zwei Reitern**, **ROMs** und **BIOS**, und der ROM-Reiter macht die komplette Durchleuchtung.
 
+![ROMs und BIOS](docs/screenshots/10-roms.png)
+
+*Reiter ROMs: Zähler der Bibliothek, Bibliotheks-Audit und „Was fehlt“.*
+
 **Das Audit betrachtet die ganze Bibliothek**, hasht sie aber nicht: Das würde bei einer Bibliothek
 mit 1,8 TB Stunden dauern. Duplikate werden mit einem **Schnell-Fingerabdruck** gesucht (die Größe plus
 die ersten und letzten 64 KB), der nichts kostet, und nur die Kandidaten werden mit dem vollständigen
